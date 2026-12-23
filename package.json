@@ -1,0 +1,14 @@
+{
+  "name": "macos-unified-log-triage-pack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline-first macOS Unified Log collection and triage Knowledge Pack",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "verify": "node verify.mjs",
+    "test": "node --test smoke.test.mjs"
+  }
+}
